@@ -1,0 +1,7 @@
+graph BT
+    A[2019: 292 ej.] --- B[2023: 191 ej.]
+    B --- C[2024: 209 ej.]
+    
+    style A fill:#f96,stroke:#333,stroke-width:2px
+    style B fill:#f66,stroke:#333,stroke-width:2px
+    style C fill:#6f6,stroke:#333,stroke-width:2px
